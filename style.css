@@ -111,6 +111,7 @@ ul {
     align-items: center;
     height: 100%;
     gap: 28px;
+    white-space: nowrap
 }
 
 .nav-list a {
@@ -134,6 +135,7 @@ ul {
     display: flex;
     align-items: center;
     gap: 12px;
+    flex-shrink: 0;
 }
 
 .btn-mail, .btn-line {
@@ -148,8 +150,12 @@ ul {
     transition: opacity 0.3s;
 }
 
-.btn-mail { background-color: #b58d53; }
-.btn-line { background-color: #06c755; }
+.btn-mail { background-color: #b58d53; 
+            white-space: nowrap;
+}
+.btn-line { background-color: #06c755; 
+            white-space: nowrap;
+}
 
 .btn-mail:hover, .btn-line:hover {
     opacity: 0.85;
