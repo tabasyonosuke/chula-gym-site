@@ -285,13 +285,12 @@ ul {
         text-align: left;
     }
 
-    
     .check-list li {
         margin-bottom: 8px;
     }
 
     .mv-image {
-        width: 90%; 
+        width: 90%;
         max-width: 400px;
         margin: 20px auto;
     }
@@ -299,8 +298,8 @@ ul {
     .mv-image img {
         width: 100%;
         height: auto;
-        display: block; 
-        border-radius: 12px; 
+        display: block;
+        border-radius: 12px;
     }
 
     .mv-buttons {
@@ -309,14 +308,159 @@ ul {
         gap: 12px;
     }
 
-    @media screen and (max-width: 960px) {
     .main-visual {
-        /* coverだと拡大されすぎるので、containを使って全体を表示させる */
-        background-size: contain; 
+        
+        background-size: contain;
     }
-}
+} 
+
+/* 新年キャンペーン案内セクション */
+.newyear-campaign {
+  padding: 40px 16px;
+  background-color: #faf8f4;
 }
 
+.newyear-campaign__inner {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 36px 24px;
+  background: #ffffff;
+  border: 2px solid #c5a059; /* ゴールド系の枠線 */
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.newyear-campaign__badge {
+  display: inline-block;
+  background: #d32f2f;
+  color: #fff;
+  font-size: 13px;
+  font-weight: bold;
+  padding: 5px 18px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+  letter-spacing: 0.06em;
+}
+
+.newyear-campaign__title {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #222;
+  margin: 0 0 20px;
+  letter-spacing: 0.08em;
+}
+
+.newyear-campaign__list {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto 18px;
+  max-width: 460px;
+}
+
+.newyear-campaign__list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px dashed #d8d8d8;
+  font-size: 16px;
+  color: #333;
+  font-weight: 500;
+}
+
+.newyear-campaign__price s {
+  color: #888;
+  font-size: 15px;
+}
+
+.newyear-campaign__price .arrow {
+  margin: 0 6px;
+  color: #d32f2f;
+  font-weight: bold;
+}
+
+.newyear-campaign__price strong {
+  color: #d32f2f;
+  font-size: 22px;
+}
+
+.newyear-campaign__total {
+  font-size: 19px;
+  font-weight: bold;
+  color: #222;
+  margin: 18px 0 12px;
+}
+
+.newyear-campaign__total span {
+  font-size: 30px;
+  color: #d32f2f;
+  background: linear-gradient(transparent 65%, #fff0a5 65%);
+  padding: 0 6px;
+}
+
+.newyear-campaign__note {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.7;
+  margin: 0 0 24px;
+}
+
+/* LINE申込ボタン */
+.newyear-campaign__btn {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 400px;
+  padding: 14px 20px;
+  background-color: #06c755;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 50px;
+  box-shadow: 0 4px 0 #059b42;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.newyear-campaign__btn:hover {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #059b42;
+}
+
+.newyear-campaign__btn .btn-sub {
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 2px;
+}
+
+.newyear-campaign__btn .btn-main {
+  font-size: 17px;
+  font-weight: bold;
+  letter-spacing: 0.04em;
+}
+
+/* スマホ対応 */
+@media screen and (max-width: 600px) {
+  .newyear-campaign {
+    padding: 28px 12px;
+  }
+  .newyear-campaign__inner {
+    padding: 24px 16px;
+  }
+  .newyear-campaign__title {
+    font-size: 22px;
+  }
+  .newyear-campaign__list li {
+    flex-direction: column;
+    gap: 4px;
+    text-align: center;
+  }
+  .newyear-campaign__total span {
+    font-size: 26px;
+  }
+}
 
 /* ==========================================
    4. 共通セクションタイトルヘッダー
@@ -694,24 +838,42 @@ ul {
 }
 
 .google-rating {
-    text-align: right;
+    display: inline-block;
+    padding: 12px 18px;
+    background-color: #faf7f2;
+    border: 1px solid #d4b982;
+    border-radius: 12px;
+    text-align: center;
+    flex-shrink: 0;
 }
 
 .rating-score {
-    font-size: 32px;
-    font-weight: bold;
-    color: #333;
-    margin-right: 8px;
+    font-family: 'Noto Serif JP', serif;
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1;
+    color: #222222;
+    margin-right: 6px;
+    font-variant-numeric: tabular-nums;
 }
 
 .stars {
+    font-size: 18px;
     color: #ffb800;
     letter-spacing: 2px;
+    vertical-align: 2px;
 }
 
 .rating-text {
+    display: block;
+    margin-top: 6px;
+    padding: 3px 10px;
     font-size: 11px;
-    color: #666;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: #8c6626;
+    background-color: #f0e6d2;
+    border-radius: 999px;
 }
 
 /* カードのグリッドレイアウト */
@@ -763,16 +925,43 @@ ul {
     margin-top: 15px;
 }
 
+/* PCではスマホ用改行を無効化 */
+.sp-only {
+    display: none;
+}
+
 /* SP調整用 */
 @media screen and (max-width: 960px) {
+    .sp-only {
+        display: block;
+    }
+
     .voice-box {
         padding: 30px 20px;
     }
+
     .voice-header {
         flex-direction: column;
         text-align: center;
         gap: 20px;
+        margin-bottom: 28px;
     }
+
+    .voice-main-title {
+        font-size: 20px;
+        line-height: 1.4;
+    }
+
+    .voice-sub-text {
+        font-size: 11px;
+        line-height: 1.5;
+    }
+
+    .google-rating {
+        width: 100%;
+        padding: 14px 16px;
+    }
+
     .voice-grid {
         grid-template-columns: 1fr;
     }
